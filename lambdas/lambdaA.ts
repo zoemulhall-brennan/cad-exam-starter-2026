@@ -20,8 +20,8 @@ export const handler: SNSHandler = async (event) => {
         title: message.title,
         capacity: message.capacity,
         ticketPrice: message.ticketPrice,
-        venueType: message.venueType,
-        eventType: message.eventType
+        venueType: venueType,
+        eventType: eventType
       }
     })
   )
